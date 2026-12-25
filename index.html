@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Cart Haven — healthy and fresh grocery</title>
+<meta name="description" content="A curated range of fresh vegetables, fruits, nuts, fish and meat for a health conscious lifestyle.">
+<meta name="theme-color" content="#076436">
+<meta property="og:title" content="Green Cart Haven">
+<meta property="og:description" content="Healthy and fresh grocery">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#products">Skip to products</a>
+<div class="page" id="home">
+
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Green Cart Haven, home"><img src="img/logo.png" width="68" height="64" alt=""></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a class="is-active" href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#featured">Service</a>
+      <a href="#products">Product</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="tools">
+      <button class="icon-btn" type="button" id="cartBtn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2.2l2.3 11h10.3l2-8H6.2"/><circle cx="9" cy="19" r="1.4"/><circle cx="16.5" cy="19" r="1.4"/></svg>
+        <span class="badge" id="badge" hidden>0</span>
+      </button>
+      <div class="pop-wrap">
+        <button class="icon-btn" type="button" data-pop="bellPop" aria-expanded="false" aria-controls="bellPop" aria-label="Offers">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16.5V11a6 6 0 0 1 12 0v5.5l1.5 1.5h-15L6 16.5Z"/><path d="M9.8 18.3a2.3 2.3 0 0 0 4.4 0"/></svg>
+        </button>
+        <div class="pop" id="bellPop" hidden>
+          <b>Offers</b>
+          <a href="#featured">Fresh vegetables: big sale</a>
+          <a href="#featured">Fresh fruit: super sale</a>
+          <a href="#featured">Fresh drinks: up to 20% off</a>
+        </div>
+      </div>
+      <div class="pop-wrap">
+        <button class="icon-btn" type="button" data-pop="userPop" aria-expanded="false" aria-controls="userPop" aria-label="Your basket summary">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3"/><path d="M5.5 19.5a6.5 6.5 0 0 1 13 0"/></svg>
+        </button>
+        <div class="pop" id="userPop" hidden>
+          <b>Guest</b>
+          <span id="userSummary">Your cart is empty</span>
+          <button type="button" class="link" id="userCart">View cart</button>
+        </div>
+      </div>
+      <button class="icon-btn burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h1>Healthy and fresh grocery</h1>
+        <p>We pride ourselves on providing a curated of the finest, nutrient-rich products that cater to your health conscious lifestyle.</p>
+        <a class="btn btn-light" href="#category">Learn more</a>
+      </div>
+      <img class="hero-img" src="img/hero.webp" width="831" height="392" alt="Milk, oil, vegetables, fruits, eggs and meat" fetchpriority="high">
+    </section>
+
+    <section class="section" id="category" aria-labelledby="catTitle">
+      <h2 id="catTitle">Category</h2>
+      <div class="cats" id="cats"></div>
+      <div class="dots" id="dots" aria-hidden="true"><i class="is-on"></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="section" id="featured" aria-labelledby="featTitle">
+      <h2 id="featTitle">Featured products</h2>
+      <div class="featured">
+        <a class="banner banner-veg" href="#products" data-filter="vegetables">
+          <span class="b-small">Fresh vegetables</span>
+          <span class="b-big">Big sale</span>
+          <img src="img/banner-vegetables.webp" width="585" height="400" alt="" loading="lazy">
+        </a>
+        <div class="banner banner-fruit">
+          <img src="img/banner-fruits.webp" width="430" height="308" alt="" loading="lazy">
+          <div class="fruit-text">
+            <p>Fresh fruit <span>Super sale</span></p>
+            <a class="btn btn-dark" href="#products" data-filter="fruits">Shop now</a>
+          </div>
+        </div>
+        <div class="banner banner-drink">
+          <div class="drink-text">
+            <div class="frame"><span class="f-top">Up to</span><strong>20%</strong><span class="f-bot">Discount</span></div>
+            <p>Enjoy your fresh drink</p>
+          </div>
+          <img src="img/banner-drinks.webp" width="544" height="270" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products" aria-labelledby="prodTitle">
+      <div class="prod-head">
+        <h2 id="prodTitle" aria-live="polite">All products</h2>
+        <button type="button" class="link" id="showAll" hidden>Show all products</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer" id="about">
+    <div><h3>About</h3><button type="button" data-soon>Who we are?</button><button type="button" data-soon>Privacy Policy</button></div>
+    <div><h3>Help</h3><button type="button" data-soon>Support</button><button type="button" data-soon>Help Center</button></div>
+    <div id="contact"><h3>Contact</h3><button type="button" data-soon>Terms &amp; Condition</button><button type="button" data-soon>Return &amp; Exchange Policy</button></div>
+    <div><h3>Follow us</h3><button type="button" data-soon>Facebook</button><button type="button" data-soon>Instagram</button></div>
+    <p class="credit">Design: Rumi Aktar, Figma Community</p>
+  </footer>
+</div>
+
+<dialog class="cart" id="cart" aria-labelledby="cartTitle">
+  <div class="cart-in">
+    <div class="cart-head"><h2 id="cartTitle">Your cart</h2><button type="button" class="icon-btn" id="cartClose" aria-label="Close cart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+    <ul id="cartList"></ul>
+    <div class="cart-foot" id="cartFoot"><p>Total <b id="cartTotal"></b></p><button type="button" class="link" id="cartClear">Clear cart</button></div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>
